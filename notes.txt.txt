@@ -1,0 +1,4 @@
+GitHub Desktop Practice Notes
+- Practiced creating and cloning a repository
+- Learning commits, pushing, and undoing changes
+- Preparing for branching, pull requests, and GitHub Pages
