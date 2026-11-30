@@ -7,3 +7,8 @@ Hobbies:
 - Reading tech articles and tutorials
 - Playing video games
 - Listening to music while coding
+
+Skills:
+- Basic HTML and CSS
+- Git and GitHub Desktop workflow
+- Troubleshooting and basic programming
